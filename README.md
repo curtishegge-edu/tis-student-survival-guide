@@ -27,7 +27,7 @@ Firebase CLI prompts for the `TIS_WORKSPACE_DOMAIN` parameter during deployment 
 
 ## Student and teacher links
 
-The shareable route is `https://YOUR-PROJECT.web.app/#/tutorial/classroom` (valid tutorial IDs: `connect`, `classroom`, `printing`, `managebac`, `powerschool`, `ai`, `help`). Add the complete URL to a Classroom material, announcement or assignment. A signed-out student is asked to sign in while the hash remains unchanged, so the same topic opens after successful sign-in. Students can open `#/progress`; authorized teachers can open `#/staff`.
+The shareable route is `https://YOUR-PROJECT.web.app/#/tutorial/classroom` (valid tutorial IDs: `connect`, `classroom`, `printing`, `managebac`, `powerschool`, `ai`, `gemini`, `flint`, `help`). Add the complete URL to a Classroom material, announcement or assignment. A signed-out student is asked to sign in while the hash remains unchanged, so the same topic opens after successful sign-in. Students can open `#/progress`; authorized teachers can open `#/staff`.
 
 ## Progress and access model
 

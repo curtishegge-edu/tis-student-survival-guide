@@ -6,7 +6,11 @@ classroom:[{correct:0,explanation:'Attaching adds a file; Turn in submits the as
 printing:[{correct:1,explanation:'Enter just page 3 in the custom page range.'},{correct:0,explanation:'Confirm the printer selection before sending the job.'},{correct:0,explanation:'MacBook print settings open from File > Print or Command-P.'}],
 managebac:[{correct:0,explanation:'TIS staff can confirm which students should use the platform.'},{correct:0,explanation:'Read the actual teacher-posted task and confirm its date.'},{correct:0,explanation:'The teacher can clarify course access and task details.'}],
 powerschool:[{correct:0,explanation:'Ask staff to verify an incorrect record; do not change official information yourself.'},{correct:0,explanation:'Portal features vary. Follow confirmed instructions or ask staff.'},{correct:0,explanation:'A blank section does not automatically mean a zero.'}],
-ai:[{correct:0,explanation:'Follow Task Rules: brainstorming is allowed, but final writing must be yours.'},{correct:0,explanation:'Keep personal information out of AI prompts.'},{correct:0,explanation:'Check task rules first and ask if permission is unclear.'}],
+ai:[
+  {correct:1,explanation:'The restriction applies to the whole assignment, including work at home. Disclosure does not give permission.'},
+  {correct:0,explanation:'An image is generated content. Identify it and cite it so your audience knows where it came from.'},
+  {correct:2,explanation:'Feedback on headings addresses organization. Your interpretation, reasoning and conclusions must be your own.'}
+],
 help:[{correct:0,explanation:'In-person staff can help you reach IT support when you cannot log in.'},{correct:0,explanation:'Useful requests explain what you tried, what happened, and the device. Never include a password.'},{correct:0,explanation:'Your teacher can clarify assignment instructions.'}]
 };
 module.exports={TUTORIAL_IDS,QUIZZES};

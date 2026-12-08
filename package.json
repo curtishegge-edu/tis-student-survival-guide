@@ -1,0 +1,6 @@
+{
+  "name": "tis-student-survival-guide",
+  "private": true,
+  "scripts": { "test:functions": "npm --prefix functions test", "deploy": "firebase deploy" },
+  "devDependencies": { "firebase-tools": "^13.11.0" }
+}

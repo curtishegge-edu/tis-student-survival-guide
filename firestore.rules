@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // All writes and staff/roster data go through trusted callable functions (Admin SDK).
+    // Students may read only their own progress. No client can read profiles or rosters.
+    match /users/{uid} { allow read, write: if false;
+      match /progress/{tutorialId} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow write: if false;
+      }
+    }
+    match /groups/{groupId} { allow read, write: if false;
+      match /students/{studentId} { allow read, write: if false; }
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

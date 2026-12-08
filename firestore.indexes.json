@@ -1,0 +1,4 @@
+{
+  "indexes": [{ "collectionGroup": "students", "queryScope": "COLLECTION_GROUP", "fields": [{ "fieldPath": "emailLower", "order": "ASCENDING" }] }],
+  "fieldOverrides": []
+}
